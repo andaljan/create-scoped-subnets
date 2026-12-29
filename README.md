@@ -1,0 +1,1 @@
+Given a network CIDR and a list of IPs/subnets to exclude, this script generates a list of the subnets that remain in scope. It's handy when a client can only give you their overall range and a list of exclusions.
